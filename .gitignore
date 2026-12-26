@@ -1,9 +1,9 @@
-MembeanBot/groq_key.txt
-MembeanBot/installer.iss
-MembeanBot/temp_full.png
-MembeanBot/temp_crop.png
-MembeanBot/run_bot.bat
-/MembeanBot/build
-/MembeanBot/dist
-MembeanBot/Membean Bot.spec
-MembeanBot/.DS_Store
+LearningPlatform/groq_key.txt
+LearningPlatform/installer.iss
+LearningPlatform/temp_full.png
+LearningPlatform/temp_crop.png
+LearningPlatform/run_bot.bat
+/LearningPlatform/build
+/LearningPlatform/dist
+LearningPlatform/Membean Bot.spec
+LearningPlatform/.DS_Store
