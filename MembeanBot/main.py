@@ -125,7 +125,7 @@ def spatial_sort_ocr(ocr_results):
     return [box[2] for row in rows for box in row]
 
 def solve_multiple_choice_with_ai(screen_text):
-    prompt = f"""You are an expert vocabulary test solver. Read the following Membean multiple-choice question carefully, analyze the context or definition, and select the correct choice.
+    prompt = f"""You are an expert vocabulary test solver. Read the following multiple-choice question carefully, analyze the context or definition, and select the correct choice.
 
 CRITICAL RULES:
 1. NEVER choose option e ('I'm not sure'). You must select the actual correct answer from a, b, c, or d.
@@ -155,7 +155,7 @@ Screen Text:
     return None
 
 def solve_typing_with_ai(screen_text, target_word_hint=""):
-    prompt = f"""You are a precise vocabulary assistant solving a Membean fill-in-the-blank or context sentence.
+    prompt = f"""You are a precise vocabulary assistant solving a fill-in-the-blank or context sentence.
 Hint / Recent Target Word: {target_word_hint}
 
 Analyze the missing word based on the sentence context and the hint provided. 
